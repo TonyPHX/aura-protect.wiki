@@ -5,6 +5,7 @@
 - [Running a Scan](Running-a-Scan)
 - [Results and Quarantine](Results-and-Quarantine)
 - [Troubleshooting](Troubleshooting)
+- [Release Notes](Release-Notes)
 - [Privacy and Licensing](Privacy-and-Licensing)
 
 ---
