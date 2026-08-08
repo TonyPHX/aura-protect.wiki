@@ -1,5 +1,17 @@
 # Aura Protect Release Notes
 
+## Version 1.1.3 — Application Icon Repair
+
+Released August 8, 2026.
+
+- Fixed corrupted 16×16 and 32×32 icon representations that could appear as colored noise in Finder, window lists, or minimized views.
+- Rebuilt the application icon from clean high-resolution macOS representations.
+- Added proper transparency around the rounded icon corners.
+- Updated the repeatable icon-generation utility so future icon builds preserve the repaired output.
+- Packaged the corrected icon in both the application bundle and the Dock icon used while Aura Protect is running.
+- Debug and optimized release builds passed, and the packaged application signature was verified.
+
+
 ## Version 1.1.2 — Scan Completion Status Fix
 
 Released August 8, 2026.
