@@ -2,24 +2,30 @@
 
 ## Privacy model
 
-Aura Protect scans selected files locally with the bundled ClamAV engine. Virus definitions and engine update information are downloaded from official upstream services. Scan reports remain on the Mac unless you explicitly save or share them.
+Aura Protect scans selected files locally with the active ClamAV engine. Virus definitions and engine update information are downloaded from official upstream services. Scan reports remain on the Mac unless you explicitly save or share them.
 
 Full Disk Access allows comprehensive local scanning. It does not authorize automatic deletion: Aura Protect's quarantine remains a separate, explicit user action.
 
 ## Aura Protect license
 
-Aura Protect is free and open-source software distributed under the GNU General Public License, version 2 only (`GPL-2.0-only`).
+Aura Protect is free and open-source software distributed under the GNU General Public License, version 2 only (GPL-2.0-only).
 
 - [Aura Protect source](https://github.com/TonyPHX/aura-protect)
 - [Aura Protect GPLv2 license](https://github.com/TonyPHX/aura-protect/blob/main/LICENSE)
 - [Third-party notices](https://github.com/TonyPHX/aura-protect/blob/main/THIRD_PARTY_NOTICES.md)
 
+The copyright year shown in **About & Licenses** follows the Mac's system year and never displays a year earlier than 2026. Beginning with Aura Protect 1.1.1, the year is rendered as an unlocalized literal so it appears as a calendar year such as 2026, without a thousands separator.
+
 ## ClamAV attribution
 
-Aura Protect is powered by ClamAV, the open-source antivirus engine maintained by the ClamAV Team and Cisco Systems, Inc. The bundled ClamAV 1.5.3 runtime is distributed under the GNU General Public License version 2.
+Aura Protect is powered by ClamAV, the open-source antivirus engine maintained by the ClamAV Team and Cisco Systems, Inc.
+
+The application includes an official ClamAV runtime and can install a newer official engine. **About & Licenses** reports the version actually in use, links to that version's corresponding source, and opens the active engine's license when available.
 
 - [ClamAV project](https://www.clamav.net)
-- [ClamAV 1.5.3 corresponding source](https://github.com/Cisco-Talos/clamav/tree/clamav-1.5.3)
+- [ClamAV source releases](https://github.com/Cisco-Talos/clamav/releases)
 - [Bundled license notices](https://github.com/TonyPHX/aura-protect/tree/main/Vendor/ClamAV/licenses)
+
+The active ClamAV runtime is distributed under the GNU General Public License version 2. ClamAV's third-party notices are preserved with the runtime and in the Aura Protect source repository.
 
 Aura Protect is an independent community project and is not affiliated with, sponsored by, or endorsed by Cisco Systems or the ClamAV project. Product names and trademarks belong to their respective owners.
