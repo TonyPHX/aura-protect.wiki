@@ -1,0 +1,139 @@
+# Aura Protect Release Notes
+
+## Version 1.1.0 — Scan Performance and Transparency
+
+Released August 7, 2026.
+
+Version 1.1.0 is a substantial scan-pipeline update focused on completing comprehensive scans faster while making coverage limits visible to the user.
+
+### Highlights
+
+- Size-aware parallel workload balancing
+- Automatic worker tuning
+- Reusable warm ClamAV daemon
+- Single inventory pass for progress and scanner input
+- Optional definition-aware incremental scanning
+- Explicit skipped-file reporting
+- Cleaner scan reports and preserved user settings
+
+### Size-aware parallel balancing
+
+Earlier versions distributed files by count. Equal file counts do not represent equal work: one worker might receive several large archives while another receives small documents.
+
+Aura Protect now estimates each file's size during inventory and assigns the next file to the worker with the smallest accumulated byte total. This reduces idle workers and the long tail caused by a single heavily loaded worker.
+
+This is an estimate. Archive compression ratio, file format, and storage latency can still make similarly sized files require different scan times.
+
+### Automatic worker tuning
+
+The recommended default automatically chooses a conservative worker count using active CPU cores and physical memory. Aura Protect uses at least two and no more than eight workers.
+
+Manual control remains available. Increasing the worker count beyond the automatic choice may reduce performance when storage bandwidth, memory pressure, or archive decompression is the bottleneck.
+
+### Warm ClamAV daemon
+
+The parallel scanner now remains loaded while Aura Protect is open. Subsequent scans can begin without reloading the complete signature database.
+
+For safety and freshness, Aura Protect stops the warm daemon:
+
+- Before a virus-definition update
+- Before an engine update check or installation
+- When scan settings require a different daemon configuration
+- When the app exits
+- When the parallel scanner fails and Aura Protect switches to fallback mode
+
+A fresh daemon is started with the current engine, definitions, and settings when needed.
+
+### Single inventory pass
+
+Aura Protect must identify the total number of eligible files before scanning so the progress meter has a real denominator.
+
+Version 1.1.0 reuses that inventory as the scanner's input. The fallback scanner also accepts the prepared list, avoiding a second directory traversal when parallel startup fails or parallel scanning is disabled.
+
+### Optional incremental scanning
+
+A new **Reuse unchanged clean files** setting can accelerate repeated scans during one app session.
+
+Incremental reuse is deliberately conservative:
+
+- It is disabled by default.
+- A file is reusable only after a clean result.
+- The identity check includes path, file size, and modification time.
+- Detected files and scan errors are never treated as reusable clean files.
+- The entire cache is invalidated when the ClamAV engine version changes.
+- The entire cache is invalidated when the daily-definition version changes.
+- The cache is memory-only and is discarded when Aura Protect quits.
+- Results report the number of unchanged files reused.
+
+Disable this setting whenever you want a fresh scan of every eligible file.
+
+### Transparent skipped-file reporting
+
+Aura Protect now separately counts files that cannot be submitted to ClamAV because they exceed the configured maximum or cannot be read.
+
+The Results screen shows:
+
+- Total files scanned
+- Threat detections
+- Scan errors
+- Files skipped by limits or access
+- Unchanged clean files reused
+- Duration and average throughput
+
+Up to 100 skipped-file examples are displayed, and saved reports include the skipped total. This makes it easier to judge whether a completed scan covered the intended target.
+
+Some paths may also be intentionally excluded when hidden-file scanning or symbolic-link following is disabled.
+
+### Progress and result behavior
+
+The progress total represents files actually scheduled for the current scan. Files skipped before scanning and unchanged files reused through incremental mode are reported separately.
+
+The findings log remains intentionally concise: clean per-file chatter is omitted while detections, warnings, access failures, and fatal scanner errors remain visible.
+
+### Compatibility and upgrade behavior
+
+- Requires macOS 14 Sonoma or newer.
+- Existing settings remain compatible.
+- Full Disk Access remains necessary for protected macOS locations.
+- The default scan target remains the current user's home folder.
+- Incremental scanning is off by default.
+- Automatic worker tuning is on by default.
+- Automatic quarantine and deletion remain prohibited.
+- The active ClamAV engine and definition databases continue to update independently of the Aura Protect app version.
+
+### Validation
+
+The 1.1.0 release was compiled in debug and optimized release configurations. The packaged application signature and bundled ClamAV command-line interface were verified before packaging.
+
+## Version 1.0.4 — Dynamic Attribution
+
+- About & Licenses now displays the ClamAV engine version actually in use.
+- The corresponding ClamAV source link follows the active version.
+- The license button opens the active engine's license when available.
+- The copyright year follows the system clock and never displays a year earlier than 2026.
+
+## Version 1.0.3 — Logging Cleanup
+
+- Definition-update logs retain outcomes, meaningful milestones, warnings, and errors.
+- Terminal escape codes, progress-bar artifacts, duplicate messages, and repetitive transfer diagnostics are removed.
+- Existing verbose update history is condensed when the version first launches.
+
+## Version 1.0.2 — Definition Signature Verification Fix
+
+- Aura Protect supplies ClamAV with the correct certificate directory when validating downloaded databases.
+- Generated FreshClam and daemon configurations include the active certificate location.
+- Certificate-path failures receive a clearer human-readable update error.
+
+## Version 1.0.1 — Reliable Definition Updates
+
+- Added definition checks every four hours while Aura Protect is open.
+- Added controlled retries after update failures.
+- Added persistent update history and last-attempt/last-success timestamps.
+- Added daily database version and release information.
+- Improved update failure explanations.
+
+## Security model
+
+Aura Protect is an on-demand scanner, not a real-time endpoint-security product. It does not delete files automatically. Quarantine happens only after the scan, when the user explicitly requests and confirms it.
+
+Aura Protect and ClamAV are open-source software distributed under GPL-compatible terms described on the [Privacy and Licensing](Privacy-and-Licensing) page.
