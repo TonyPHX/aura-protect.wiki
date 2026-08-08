@@ -1,5 +1,18 @@
 # Aura Protect Release Notes
 
+## Version 1.1.2 — Scan Completion Status Fix
+
+Released August 8, 2026.
+
+- Fixed completed scans being labeled “Scan failed” whenever any ClamAV worker returned an error code.
+- Aura Protect now reports “Scan complete with issues” when files were successfully processed but ClamAV encountered one or more access, read, or worker errors.
+- “Scan failed” is now reserved for errors that occur before any file can be processed.
+- The Scan page displays an orange explanation and directs the user to Results.
+- Results and saved reports preserve the affected paths, error count, ClamAV exit code, and skipped-file details.
+- ClamAV exit code 1 continues to mean detections were found, not scanner failure.
+- Debug and optimized release builds passed; the packaged app signature was verified.
+
+
 ## Version 1.1.1 — Copyright Year Formatting Fix
 
 Released August 7, 2026.
