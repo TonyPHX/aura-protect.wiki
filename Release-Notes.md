@@ -1,5 +1,15 @@
 # Aura Protect Release Notes
 
+## Version 1.1.1 — Copyright Year Formatting Fix
+
+Released August 7, 2026.
+
+- Fixed the About & Licenses copyright year appearing with a locale-specific thousands separator, such as “2,026.”
+- The current system year is now converted to an unlocalized year string and rendered verbatim.
+- The existing safeguard remains: Aura Protect never displays a copyright year earlier than 2026.
+- No scanning, definition-update, quarantine, or performance behavior changed in this maintenance release.
+- The application was compiled in debug and optimized release configurations, packaged as version 1.1.1, and its app signature was verified.
+
 ## Version 1.1.0 — Scan Performance and Transparency
 
 Released August 7, 2026.
