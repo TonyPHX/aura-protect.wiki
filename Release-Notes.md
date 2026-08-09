@@ -1,5 +1,17 @@
 # Aura Protect Release Notes
 
+## Version 1.1.4 — Signature Delta Display Fix
+
+Released August 9, 2026.
+
+- Corrected the dashboard comparison for the number of protection signatures.
+- The comparison is calculated as the current signature total minus the previous update total.
+- A green “since previous update” value is displayed only when the current total is greater than the previous total.
+- Unchanged totals and decreases no longer display zero or negative deltas.
+- The first recorded signature snapshot continues to show “Baseline recorded.”
+- Debug and optimized release builds passed, and the packaged application signature was verified.
+
+
 ## Version 1.1.3 — Application Icon Repair
 
 Released August 8, 2026.
