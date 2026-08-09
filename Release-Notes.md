@@ -1,5 +1,20 @@
 # Aura Protect Release Notes
 
+## Version 1.1.5 — Bulk Remediation
+
+Released August 9, 2026.
+
+- Added a prominent **Remediate All** action when a completed scan contains one or more detections.
+- Power users can quarantine all outstanding detections together instead of processing each file separately.
+- Added an individual **Remediate** action beside every unquarantined detection for selective review.
+- Bulk and individual actions share the same validated quarantine engine and ignore paths that are no longer eligible.
+- Every remediation still requires an explicit confirmation.
+- Detected files are moved into Aura Protect’s private quarantine; they are never automatically deleted.
+- Recovery metadata and restrictive file permissions continue to be saved for every successfully quarantined item.
+- Partial failures report how many files were moved and identify each file that could not be remediated.
+- Debug and optimized release builds passed, and the packaged application signature was verified.
+
+
 ## Version 1.1.4 — Signature Delta Display Fix
 
 Released August 9, 2026.
