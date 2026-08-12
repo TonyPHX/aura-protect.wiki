@@ -1,5 +1,16 @@
 # Aura Protect Release Notes
 
+## Version 1.1.6 — Simplified Definition Status
+
+Released August 12, 2026.
+
+Removed the display of definition count changes between updates. The metric didn't contribute to the primary goal of helping users efficiently scan and assess their host, so the interface has been simplified to focus on information that directly supports that workflow.
+
+- The Status dashboard continues to show the current protection-signature total and database breakdown.
+- Aura Protect no longer records a previous signature snapshot solely for comparison.
+- The optimized release build passed and the packaged application signature was verified.
+
+
 ## Version 1.1.5 — Bulk Remediation
 
 Released August 9, 2026.
