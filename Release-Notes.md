@@ -1,5 +1,18 @@
 # Aura Protect Release Notes
 
+## Version 1.1.7 — Focused Error Logging
+
+Released August 21, 2026.
+
+- Refactored scan logging so successfully scanned files with an `OK` status never appear in the log.
+- Detection results remain in the dedicated remediation list rather than being duplicated in the error log.
+- Routine file-access failures—including permission denials, inaccessible paths, and files that cannot be opened—are suppressed from the log.
+- The log now displays only genuine operational scanner errors.
+- A clean error log reports: “No genuine scan errors were reported.”
+- **Remediate All** and individual remediation remain available for detected files.
+- The optimized release build passed and the packaged application signature was verified.
+
+
 ## Version 1.1.6 — Simplified Definition Status
 
 Released August 12, 2026.
