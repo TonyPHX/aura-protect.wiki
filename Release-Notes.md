@@ -1,5 +1,16 @@
 # Aura Protect Release Notes
 
+## Version 1.1.8 — Compact, Structured Logs
+
+Released August 21, 2026.
+
+- Added a clearly labeled **Detections and concerning results** section with direct access to individual remediation and **Remediate All**.
+- Constrained the detections, files-not-scanned, genuine-error, and definition-update panels to modest heights.
+- Added visible vertical scroll indicators to every log-style panel.
+- Large result sets remain fully reviewable without expanding the Results or Definitions screens into walls of text.
+- The optimized release build passed and the packaged application signature was verified.
+
+
 ## Version 1.1.7 — Focused Error Logging
 
 Released August 21, 2026.
