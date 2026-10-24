@@ -2,7 +2,7 @@
 
 ## Download the Mac app
 
-Open the [latest GitHub release](https://github.com/TonyPHX/aura-protect/releases/latest), download the macOS ZIP, extract **Aura Protect.app**, and move it to Applications. Quit an older running copy before replacing it. Version 1.1.9 supports Apple silicon and Intel Macs running macOS 14 or later.
+Open the [latest GitHub release](https://github.com/TonyPHX/aura-protect/releases/latest), download the macOS ZIP, extract **Aura Protect.app**, and move it to Applications. Quit an older running copy before replacing it. Version 1.2.0 supports Apple silicon and Intel Macs running macOS 14 or later.
 
 ## Build from source
 

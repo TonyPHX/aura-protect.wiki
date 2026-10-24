@@ -1,6 +1,6 @@
 # Engine and Definition Updates
 
-Aura Protect 1.1.9 bundles the universal ClamAV 1.5.4 runtime. **About & Licenses** shows the active runtime, which can be newer than the bundled copy.
+Aura Protect 1.2.0 bundles the universal ClamAV 1.5.4 runtime. **About & Licenses** shows the active runtime, which can be newer than the bundled copy.
 
 ## Engine updates
 

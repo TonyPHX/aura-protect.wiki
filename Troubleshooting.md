@@ -73,6 +73,12 @@ If this repeats:
 
 A warm daemon is reused only while it remains healthy and its settings still match the next scan.
 
+## The console has no throughput yet, or reports zero files per second
+
+Inventory is indeterminate until a total exists. Throughput samples begin once scanning starts and a measurement interval completes. The chart measures completed files, not bytes or CPU use. An archive can occupy the scanner without completing another file, so a zero interval or unchanged ring is not by itself evidence of a stalled scanner.
+
+**Last Reported File** is a file ClamAV has reported; it is not necessarily the file currently being inspected. The console uses **Current File** only for an explicit scanning event. Start/Cancel controls remain fixed at the bottom while the content scrolls. See [Scan Console](Scan-Console).
+
 ## Progress appears slow near completion
 
 Large archives can take much longer than ordinary files. Version 1.1.0 balances workers by estimated file size, but compressed contents can expand unpredictably.

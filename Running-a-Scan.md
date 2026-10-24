@@ -8,7 +8,7 @@ Full Disk Access allows protected locations to be inspected. Readable files can 
 
 ## Choose a target
 
-The default target is your home folder. Choose **Choose…** to scan another file or folder, or use **Scan Downloads**, **Scan Desktop**, or **Scan Applications**. Finder Services and Open With can queue selected targets; see [Background Scans and Finder](Background-Scans-and-Finder).
+The default target is your home folder. Use **Choose Target…** to select another file or folder, or open **Quick targets** to scan Downloads, Desktop, or Applications. Finder Services and Open With can queue selected targets; see [Background Scans and Finder](Background-Scans-and-Finder).
 
 Aura Protect first inventories eligible files. This gives the progress meter a real total before scanning begins. In version 1.1.0, the same inventory is passed to ClamAV, avoiding a second directory traversal.
 
@@ -17,8 +17,8 @@ Aura Protect first inventories eligible files. This gives the progress meter a r
 1. Open **Scan**.
 2. Confirm the target.
 3. Select **Start Scan**.
-4. Watch the scanned-file count, total, elapsed time, and estimated time remaining.
-5. Select **Cancel** if you need to stop. Cancellation does not delete or quarantine anything.
+4. Watch the segmented file-progress ring, measured throughput, worker queues, elapsed time, and approximate remaining time in the [Scan Console](Scan-Console).
+5. Select **Cancel Scan** if you need to stop. Cancellation does not delete or quarantine anything.
 
 The estimate becomes more useful after enough files have completed. Large archives and disk contention can still change the remaining time.
 

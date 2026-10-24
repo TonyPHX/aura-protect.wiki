@@ -6,6 +6,10 @@ Aura Protect scans selected files locally with the active ClamAV engine. Virus d
 
 Full Disk Access allows comprehensive local scanning. It does not authorize automatic deletion: Aura Protect's quarantine remains a separate, explicit user action.
 
+## Live console measurements
+
+The scan console derives file rates and worker progress from local scanner output. Its recent-minute chart keeps at most 61 samples in memory. File paths are shown locally and may be visible in screenshots; redact them before sharing. These measurements do not add a remote telemetry service.
+
 ## Local history and optional background work
 
 The latest 100 completed scans are stored privately at `~/Library/Application Support/Aura Protect/scan-history.json`. Entries include paths and detection details; review private paths before sharing reports. Quarantine files and recovery metadata are stored under the same support directory in `Quarantine`.

@@ -1,5 +1,20 @@
 # Aura Protect Release Notes
 
+## Version 1.2.0 — Native Scan Console
+
+Released October 24, 2026. [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.0).
+
+- Replaced the basic Scan screen with a native dark science-console interface: segmented progress, cyan/amber/violet accents, precise typography, and restrained motion.
+- Added measured recent-minute throughput, elapsed time, approximate ETA, and actual worker-queue completion. Rate history is bounded to 61 samples.
+- Distinguished explicit **Current File** events from **Last Reported File** output. No synthetic worker activity or security score is displayed.
+- Kept detections, skipped files, incomplete inspections, errors, and reused results separate.
+- Kept Start/Cancel controls visible during scrolling, added responsive narrow-window layout, and respected Reduce Motion for ring and queue transitions.
+- Preserved scan presets, cancellation, offline operation, quarantine safeguards, and background scan behavior. Bundled ClamAV remains 1.5.4; signing remains ad-hoc.
+
+Validation included native rendered-state inspection at wide and narrow sizes, measured-telemetry checks, real ClamAV fixture scans with matching inventory/worker/completion counts, a live app-loop check over 3,500 harmless files, and optimized Apple silicon/Intel builds. Intel is cross-compiled rather than tested on separate Intel hardware. No new automated build/test pipeline or Developer ID signing was added.
+
+See [Scan Console](Scan-Console) for the graphics, data meanings, and limitations.
+
 ## Version 1.1.9 — Safer Scanning and Mac Conveniences
 
 Released October 24, 2026. [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.1.9).
