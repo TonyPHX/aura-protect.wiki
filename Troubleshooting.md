@@ -2,11 +2,9 @@
 
 ## A readiness item is red
 
-Open **Status** and use the action beside the red item. Aura Protect requires:
+Open **Status** and review the affected item. Aura needs a working installed engine and installed databases. Update checks can fail while offline without disabling those components. Check the last successful definition check in **Updates** and update when possible.
 
-- Full Disk Access
-- A working and current ClamAV engine
-- Installed and current virus definitions
+Full Disk Access is needed for protected locations; readable files can still be scanned without it.
 
 Parallel scanner availability affects performance, not malware-detection logic. If it cannot connect, Aura Protect uses the single-process scanner and reports the fallback on the dashboard.
 
@@ -53,7 +51,7 @@ Current releases pass the active ClamAV certificate directory to the updater, sc
 
 ## Engine update fails
 
-Confirm internet access and try again. Aura Protect downloads official ClamAV macOS packages, verifies the published SHA-256 digest, prepares a private managed runtime, and keeps Homebrew optional.
+Confirm internet access and try again. Aura verifies the official package digest and Cisco publisher identity, then checks the runtime programs before activating a private managed engine. A failure keeps the installed engine available. If a newly installed engine has problems, **Updates → Restore Previous Engine** is available when a previous runtime was retained. Homebrew remains optional. See [Engine and Definition Updates](Engine-and-Definition-Updates).
 
 The About & Licenses screen displays the engine version actually in use rather than a fixed bundled version.
 
@@ -88,6 +86,7 @@ Review **Results → Files not scanned** and the saved report.
 Possible reasons:
 
 - The file exceeds the configured maximum size.
+- Its filename contains a line break; rename it before scanning.
 - macOS denied read access.
 - A containing directory could not be enumerated.
 - Hidden files were excluded by settings.
@@ -98,7 +97,7 @@ Increase the file-size limit or correct access only when appropriate. Larger lim
 
 ## Incremental mode reused unexpected files
 
-Incremental reuse is based on path, size, modification time, active engine version, and daily-definition version. It lasts only for the current app session.
+Incremental reuse checks file contents, identity, and stable metadata, and is invalidated by changes to scan options, the engine executable/version, and every database file. It lasts only for the current app session. Content hashing itself takes time; disable reuse if it does not help your workload.
 
 Turn **Reuse unchanged clean files** off and run another scan to force every eligible file through ClamAV again.
 
@@ -109,7 +108,7 @@ Do not panic and do not delete it automatically.
 1. Review the detected path and signature name.
 2. Save the scan report.
 3. Research possible false positives.
-4. Use **Quarantine Detected Files…** only if you decide isolation is appropriate.
+4. Use individual **Remediate…** or **Remediate All…** only if you decide isolation is appropriate.
 5. Confirm the quarantine action.
 
 Aura Protect moves confirmed files into its private quarantine and saves recovery metadata. It does not automatically delete them.
@@ -119,6 +118,16 @@ Aura Protect moves confirmed files into its private quarantine and saves recover
 Current definition-update logs remove terminal control codes, progress bars, duplicate warnings, and routine transport messages. Scan results omit clean files and focus on detections and errors.
 
 If old update chatter remains, launch Aura Protect 1.0.3 or newer once; it normalizes the existing history.
+
+## Scheduled scans, Downloads, or Finder requests do not run
+
+See [Background Scans and Finder](Background-Scans-and-Finder). Aura must remain open for monitoring and scheduling. Work waits while a scan/update is busy or findings need review. Existing Downloads files are not scanned merely by enabling monitoring, and partial or unstable downloads wait.
+
+Finder Services may require enabling **Scan with Aura Protect** in macOS Keyboard Shortcuts → Services after launching the current built app. Open With is an alternative.
+
+## An encrypted or inspection-limited file appears
+
+This is an incomplete inspection, not a malware verdict. Review the affected path, obtain a readable/decrypted copy only when appropriate, or adjust the configured size limit and scan again. Do not treat the file as confirmed clean.
 
 ## Reporting a problem
 

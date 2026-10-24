@@ -1,5 +1,24 @@
 # Aura Protect Release Notes
 
+## Version 1.1.9 — Safer Scanning and Mac Conveniences
+
+Released October 24, 2026. [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.1.9).
+
+- Bundled ClamAV 1.5.4 security fixes; macOS 14 or later, Apple silicon and Intel.
+- Kept useful scanning available offline with a working installed engine and definitions.
+- Strengthened optional clean-result reuse with content and metadata checks, invalidating on scan-setting, engine, and all database-file changes.
+- Verified Cisco engine-package identity and digest, checked runtime programs before activation, and retained the previous engine for rollback.
+- Added Quiet, Balanced, and Fast modes with automatic resource limits and measured byte-balanced concurrent queues. [Benchmark details and limitations](https://github.com/TonyPHX/aura-protect/blob/main/PERFORMANCE.md).
+- Added quarantine restoration, detection details, overwrite/changed-file refusal, and local history for the last 100 completed scans.
+- Distinguished incomplete inspections from confirmed detections and clean results, with separate scanned/reused/skipped/incomplete counts and report details.
+- Added scan presets, Finder Services/Open With requests, opt-in daily scans, and stable completed-Downloads monitoring while Aura is open.
+- Paused background work for unreviewed detections; quarantine remains manual.
+- Drained scanner output before completion, isolated cancelled scans, and avoided daemon socket collisions during restarts.
+
+Validation included optimized builds for both architectures, universal ZIP extraction and deep/strict signature verification, native Apple silicon fixture checks, and an isolated real official engine installation. Intel was cross-compiled rather than exercised on separate Intel hardware. Synthetic benchmarks do not establish full-database memory or battery guarantees. Finder service registration depends on macOS registering the launched app.
+
+Ad-hoc signing remains in use. Developer ID signing, notarization, CI, and an automated test suite were not added.
+
 ## Version 1.1.8 — Compact, Structured Logs
 
 Released August 21, 2026.

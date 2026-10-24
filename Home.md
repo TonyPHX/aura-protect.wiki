@@ -12,18 +12,19 @@ Aura Protect is a native macOS graphical front end for the open-source ClamAV an
 4. [Resolve common problems](Troubleshooting)
 5. [Read the detailed release notes](Release-Notes)
 
-## What is new in 1.1.0
+## Current release: 1.1.9
 
-Aura Protect 1.1.0 improves complete-scan performance without reducing detection coverage:
+[Download Aura Protect 1.1.9](https://github.com/TonyPHX/aura-protect/releases/tag/v1.1.9) for macOS 14 or later. The app supports Apple silicon and Intel and uses ad-hoc signing.
 
-- Files are inventoried once for progress and scanner input.
-- Parallel workers are balanced by estimated file size instead of file count.
-- Worker count can be tuned automatically for the Mac's CPU and memory.
-- The ClamAV daemon remains warm between scans, avoiding repeated signature loading.
-- Optional incremental mode can reuse unchanged clean results during the current session.
-- Oversized, unreadable, and inaccessible files are clearly reported.
+- Bundled ClamAV 1.5.4 and scanning with installed definitions when offline.
+- Content-verified optional clean-result reuse, invalidated by scan settings, engine changes, and all definition files.
+- Quiet, Balanced, and Fast modes with CPU, memory, Low Power Mode, and thermal limits.
+- Quarantine restoration, detection details, and the latest 100 completed scans in History.
+- Downloads, Desktop, and Applications presets, plus Finder Services and Open With requests.
+- Opt-in daily scans and stable Downloads monitoring while Aura remains open.
+- Publisher-verified engine updates with previous-engine rollback.
 
-See [Release Notes](Release-Notes) for behavior, safety details, and limitations.
+See [Release Notes](Release-Notes), [Background Scans and Finder](Background-Scans-and-Finder), and [Engine and Definition Updates](Engine-and-Definition-Updates).
 
 ## Important safety behavior
 

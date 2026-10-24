@@ -1,8 +1,12 @@
 # Getting Started
 
-## Install from source
+## Download the Mac app
 
-Aura Protect currently provides a source build. You need the Swift toolchain supplied by Xcode or Apple Command Line Tools.
+Open the [latest GitHub release](https://github.com/TonyPHX/aura-protect/releases/latest), download the macOS ZIP, extract **Aura Protect.app**, and move it to Applications. Quit an older running copy before replacing it. Version 1.1.9 supports Apple silicon and Intel Macs running macOS 14 or later.
+
+## Build from source
+
+Alternatively, build using a compatible Swift toolchain supplied by Xcode or Apple Command Line Tools.
 
 ```sh
 git clone https://github.com/TonyPHX/aura-protect.git
@@ -39,4 +43,8 @@ The Status dashboard checks:
 - Virus-definition freshness
 - Parallel scan-worker availability
 
-Aura Protect automatically attempts to update the engine and definitions. Wait until the core readiness items are green before scanning. A parallel-worker problem affects speed, not the ability to run a safe single-process scan.
+Aura Protect automatically attempts to update the engine and definitions. A working installed engine and installed databases allow scanning even if an online update check fails. Check **Updates** for the last successful definition check and update when internet access is available.
+
+Full Disk Access is required for protected locations, not every readable file. A parallel-worker problem affects speed; Aura can fall back to single-process scanning.
+
+For next steps, see [Running a Scan](Running-a-Scan), [Background Scans and Finder](Background-Scans-and-Finder), and [Engine and Definition Updates](Engine-and-Definition-Updates).

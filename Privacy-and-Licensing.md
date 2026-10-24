@@ -6,6 +6,14 @@ Aura Protect scans selected files locally with the active ClamAV engine. Virus d
 
 Full Disk Access allows comprehensive local scanning. It does not authorize automatic deletion: Aura Protect's quarantine remains a separate, explicit user action.
 
+## Local history and optional background work
+
+The latest 100 completed scans are stored privately at `~/Library/Application Support/Aura Protect/scan-history.json`. Entries include paths and detection details; review private paths before sharing reports. Quarantine files and recovery metadata are stored under the same support directory in `Quarantine`.
+
+Daily scheduling and Downloads monitoring are optional and off by default. They run only while Aura is open, use local scanning, and never move detected files automatically. Monitoring does not prevent a file from opening.
+
+The current release bundles ClamAV 1.5.4. Engine downloads are verified against their published digest and Cisco installer identity. Aura itself continues to use ad-hoc signing.
+
 ## Aura Protect license
 
 Aura Protect is free and open-source software distributed under the GNU General Public License, version 2 only (GPL-2.0-only).

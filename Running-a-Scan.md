@@ -2,18 +2,13 @@
 
 ## Before scanning
 
-The Status screen should be green for:
+A working installed ClamAV engine and installed definition databases are required. An unsuccessful online update check does not prevent scanning with those installed components. The Status screen distinguishes available scanning from current update checks.
 
-- Full Disk Access
-- Current ClamAV engine
-- Current virus definitions
-- Parallel scanner availability when parallel scanning is enabled
-
-Aura Protect will not begin a scan until the core readiness checks succeed.
+Full Disk Access allows protected locations to be inspected. Readable files can be scanned without it; inaccessible locations may be skipped. Parallel availability affects speed, with single-process fallback when parallel startup fails.
 
 ## Choose a target
 
-The default target is your home folder. Choose **Choose…** to scan another file or folder.
+The default target is your home folder. Choose **Choose…** to scan another file or folder, or use **Scan Downloads**, **Scan Desktop**, or **Scan Applications**. Finder Services and Open With can queue selected targets; see [Background Scans and Finder](Background-Scans-and-Finder).
 
 Aura Protect first inventories eligible files. This gives the progress meter a real total before scanning begins. In version 1.1.0, the same inventory is passed to ClamAV, avoiding a second directory traversal.
 
@@ -33,7 +28,7 @@ Open **Scan Settings** from the Scan screen.
 
 ### Faster parallel scanning
 
-Parallel scanning uses ClamAV's daemon and multiple clients. Aura Protect 1.1.0:
+Parallel scanning uses ClamAV's warm daemon and byte-balanced concurrent file-list clients. Aura Protect:
 
 - Keeps the daemon warm between scans so definitions do not need to be loaded repeatedly.
 - Balances workers using estimated file size, reducing the chance that one worker receives all large files.
@@ -44,7 +39,15 @@ The warm daemon stops before engine or definition updates and when Aura Protect 
 
 ### Automatically tune workers
 
-This is recommended. Aura Protect selects a conservative worker count using the Mac's active CPU cores and physical memory, with a maximum of eight workers.
+Automatic tuning is recommended. Choose a mode:
+
+- **Quiet:** one worker with lower process priority.
+- **Balanced:** up to four workers, within CPU and physical-memory limits.
+- **Fast:** up to eight workers, within those limits.
+
+Automatic tuning reduces workers during Low Power Mode or high thermal pressure. Quiet stays at one worker even if manual tuning was previously selected. History records the actual mode, worker count, and duration.
+
+The [manual benchmark results](https://github.com/TonyPHX/aura-protect/blob/main/PERFORMANCE.md) explain the synthetic measurements and their limits; they do not establish full-database memory or battery guarantees.
 
 Turn automatic tuning off only when testing a specific manual value. More workers are not always faster; storage contention and archive decompression can become the limiting factors.
 
@@ -54,8 +57,9 @@ This optional incremental mode is off by default.
 
 When enabled:
 
-- Clean files scanned earlier in the current Aura Protect session may be reused if their path, size, and modification time have not changed.
-- Reuse is immediately cleared when the ClamAV engine version or daily-definition version changes.
+- Reuse requires matching file contents (SHA-256), identity, and stable metadata. Clean files are checked before and after scanning before being cached.
+- Reuse is invalidated by changes to scan-affecting settings, the engine executable/version, or any database file.
+- Content verification adds disk I/O; turn reuse off if it does not help your workload.
 - Detections and scan errors are never recorded as reusable clean results.
 - The Results screen reports how many unchanged files were reused.
 - The cache is memory-only and disappears when Aura Protect quits.
@@ -91,13 +95,16 @@ A completed scan covers every eligible file in the selected inventory. Files may
 - Larger than the configured file-size limit
 - Unreadable because of permissions
 - Inside directories macOS would not allow Aura Protect to enumerate
+- Named with line breaks, which the command-line result protocol cannot safely represent
 - Intentionally excluded through hidden-file or symbolic-link settings
 - Reused through optional incremental mode
 
-Review the **Files not scanned**, **Unchanged files reused**, and **Scan errors** totals before treating a scan as comprehensive.
+Encrypted files or files that hit inspection limits appear under **Files needing further inspection**. They are not confirmed clean or confirmed malware.
+
+Review skipped, incomplete, reused, and error totals before treating a scan as comprehensive. Elapsed time includes inventory and scanner startup.
 
 ## Results and quarantine
 
-Only concerning detections and scan errors appear in the main result log. Clean per-file output is intentionally omitted.
+Detections have a dedicated panel; genuine operational errors have a separate log. Clean per-file output and routine access-failure chatter are omitted from that log. Review skipped and incomplete details separately.
 
 Aura Protect never deletes files automatically. See [Results and Quarantine](Results-and-Quarantine).

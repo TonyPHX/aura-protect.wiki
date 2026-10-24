@@ -9,7 +9,8 @@ Review these values:
 - **Files scanned** — files actually submitted to ClamAV during this run
 - **Threats** — concerning detections reported by ClamAV
 - **Scan errors** — scanner or per-file errors
-- **Skipped by limits or access** — files not submitted because they were too large or unreadable
+- **Skipped by limits or access** — files not submitted because of size, access, or unsupported line-break filenames
+- **Incomplete inspection** — encrypted files or files that reached inspection limits; neither confirmed clean nor confirmed malware
 - **Unchanged files reused** — clean results reused by optional incremental mode
 - **Duration** and **average throughput**
 - **Protection signatures** active for the scan
@@ -18,9 +19,9 @@ A completed progress bar does not convert skipped or reused files into scanned f
 
 ## Findings log
 
-The log focuses on concerning detections, warnings, access problems, and fatal scanner errors. Clean per-file output is intentionally omitted.
+The **Detections and concerning results** panel shows detections and their signature names, with individual **Remediate…** and **Remediate All…** actions. The **Genuine scan errors** log omits clean per-file output and routine access failures. An empty error log reads “No genuine scan errors were reported”; that does not mean there were no detections, skipped files, or incomplete inspections.
 
-If there are no concerns, Aura Protect reports that no concerning detections or scan errors were found.
+Review **Files needing further inspection** separately for encrypted or inspection-limited files.
 
 ## Files not scanned
 
@@ -37,11 +38,12 @@ Select **Save Report…** after the scan. The text report includes:
 - Completion time and target
 - Active ClamAV engine
 - Protection-signature count
-- Scanned, detected, error, skipped, and reused totals
+- Scanned, detected, error, skipped, incomplete, and reused totals
 - Duration and throughput
-- Detection paths
+- Detection paths and signature names
+- Incomplete-inspection paths
 - Quarantine disposition
-- Concerning findings and errors
+- Genuine scanner errors
 - Up to 100 skipped-file details
 
 Review and redact private paths before sharing a report publicly.
@@ -54,17 +56,27 @@ If detections are present:
 
 1. Review the detected paths.
 2. Consider whether a detection could be a false positive.
-3. Select **Quarantine Detected Files…** only if you want isolation.
+3. Select **Remediate…** beside an individual finding or **Remediate All…** only if you want isolation.
 4. Read the confirmation.
 5. Confirm the move.
 
-The file is moved into Aura Protect's private quarantine folder. Recovery metadata is saved with it.
+The file is moved into Aura Protect's private quarantine folder. Recovery metadata includes the original path, detection name, content digest, engine version, and ordinary permissions. If a file has changed since detection, Aura refuses to quarantine it; scan it again first.
 
 ## Open quarantine
 
 Select **Show Quarantine Folder** to inspect isolated items and their metadata.
 
-Do not execute quarantined files. Restore or delete anything only after you have independently determined the appropriate action.
+## Restore a quarantined file
+
+Open **Quarantine**, review the record, select **Restore…**, and confirm only if you trust the file. Aura checks the stored file and digest, restores to the original location, and refuses to overwrite an existing file. Older quarantine records remain readable; some older details may be unavailable.
+
+If the original location is occupied, move or rename the existing file yourself before retrying. If the file changed or is missing, investigate rather than forcing a restore.
+
+## Review and history
+
+If you choose to keep remaining detected files in place, use **Keep Remaining Files and Mark Reviewed…** and confirm. Background scans wait until findings are quarantined or explicitly reviewed.
+
+**History** retains the most recent 100 completed scans locally, including target, result counts, detections, mode, workers, and duration. It does not turn a reused or incomplete inspection into a new clean scan.
 
 ## False positives
 
@@ -80,6 +92,4 @@ Useful next steps include:
 
 ## Incremental results
 
-When **Reuse unchanged clean files** is enabled, the reuse total represents files previously reported clean during the same app session whose path, size, and modification time remain unchanged.
-
-The cache resets after an engine or daily-definition version change and when Aura Protect quits. Turn incremental mode off for a fresh scan of every eligible file.
+When **Reuse unchanged clean files** is enabled, a reused result requires matching file contents and stable identity/metadata during the same session. Scan-setting, engine, or any database-file changes invalidate reuse. The cache disappears when Aura quits. Turn the option off for a fresh scan of every eligible file.
