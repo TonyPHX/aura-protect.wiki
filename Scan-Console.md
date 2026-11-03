@@ -36,3 +36,7 @@ Detections, skipped files, incomplete inspections, operational errors, and reuse
 Start/Cancel stays at the bottom while content scrolls. **Choose Target…**, **Quick targets**, and **Scan Settings** remain available when idle. **View Results** opens the report after a scan. Existing detection/incomplete-result navigation is preserved.
 
 Narrow windows stack the progress and telemetry panels. Worker lists scroll when necessary. Ring and queue transitions respect macOS Reduce Motion; numeric counters update directly. Key progress and worker counts have accessibility labels, and controls remain native keyboard-accessible buttons.
+
+## Upcoming 1.2.1 worker lanes
+
+In the unreleased 1.2.1 candidate, lanes show **completed / assigned files**. The assigned total can grow as a worker pulls another batch, while the global ring retains its fixed full-inventory denominator. The native console styling and controls remain intact. See [development status](Development-1.2.1).

@@ -108,3 +108,7 @@ Review skipped, incomplete, reused, and error totals before treating a scan as c
 Detections have a dedicated panel; genuine operational errors have a separate log. Clean per-file output and routine access-failure chatter are omitted from that log. Review skipped and incomplete details separately.
 
 Aura Protect never deletes files automatically. See [Results and Quarantine](Results-and-Quarantine).
+
+## Upcoming 1.2.1 performance changes
+
+The unreleased candidate uses a bounded shared batch queue for larger scans and faster metadata preparation. Existing modes and coverage settings are preserved. History and reports add phase timings to help identify whether preparation, startup, or matching dominates a long scan. See [candidate measurements and limits](Development-1.2.1); these changes are not in the published 1.2.0 download.

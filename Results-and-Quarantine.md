@@ -93,3 +93,7 @@ Useful next steps include:
 ## Incremental results
 
 When **Reuse unchanged clean files** is enabled, a reused result requires matching file contents and stable identity/metadata during the same session. Scan-setting, engine, or any database-file changes invalidate reuse. The cache disappears when Aura quits. Turn the option off for a fresh scan of every eligible file.
+
+## Upcoming 1.2.1 timing and coverage details
+
+The unreleased candidate adds preparation, scanner-startup, and scanning durations to new History entries and saved reports; older entries remain readable. A mismatch between expected and returned batch results produces an error rather than a clean completion. Quarantine and restoration behavior is unchanged. See [development status](Development-1.2.1).

@@ -149,3 +149,7 @@ When opening an issue, include:
 - Reproduction steps
 
 Do not post private file contents, usernames, or sensitive full paths unless necessary and intentionally redacted.
+
+## Comparing slow scans with the 1.2.1 candidate
+
+The unreleased candidate records preparation, startup, and scanning time separately in History and reports. Include those values, mode/worker count, engine/database versions, and skipped/incomplete totals when reporting performance. Expensive single archives can still take a long time; increased workers do not split one file across parsers. The reported fixture improvements are not a full-disk guarantee. See [measurements and release status](Development-1.2.1).

@@ -48,3 +48,7 @@ Aura Protect automatically attempts to update the engine and definitions. A work
 Full Disk Access is required for protected locations, not every readable file. A parallel-worker problem affects speed; Aura can fall back to single-process scanning.
 
 For next steps, see [Running a Scan](Running-a-Scan), [Background Scans and Finder](Background-Scans-and-Finder), and [Engine and Definition Updates](Engine-and-Definition-Updates).
+
+## Development builds
+
+The current public release is 1.2.0. The 1.2.1 candidate is not yet published; see [development status](Development-1.2.1) before comparing versions or replacing a public release.
