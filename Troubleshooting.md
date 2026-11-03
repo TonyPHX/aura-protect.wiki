@@ -153,3 +153,7 @@ Do not post private file contents, usernames, or sensitive full paths unless nec
 ## Comparing slow scans with 1.2.1
 
 Version 1.2.1 records preparation, startup, and scanning time separately in History and reports. Include those values, mode/worker count, engine/database versions, and skipped/incomplete totals when reporting performance. Expensive single archives can still take a long time; increased workers do not split one file across parsers. The reported fixture improvements are not a full-disk guarantee. See [measurements and release status](Development-1.2.1).
+
+## Why does the speedometer drop or show Standby?
+
+A file/second reading measures completed files, not CPU work. A long archive can leave a measured interval at zero while scanning continues. Preparation has no invented rate, and stopped scans park the live needle. Average, peak, and the trace may show the last session, labeled **Last Scan**. The visible adaptive range changes with the session peak, so compare numerical rates rather than needle position alone. See [Status Dashboard](Status-Dashboard).

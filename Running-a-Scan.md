@@ -112,3 +112,7 @@ Aura Protect never deletes files automatically. See [Results and Quarantine](Res
 ## 1.2.1 performance changes
 
 Version 1.2.1 uses a bounded shared batch queue for larger scans and faster metadata preparation. Existing modes and coverage settings are preserved. History and reports add phase timings to help identify whether preparation, startup, or matching dominates a long scan. See [measurements and limits](Development-1.2.1). These changes are included in the published 1.2.1 download.
+
+## Status dashboard in 1.2.2
+
+Status now provides live/average speed instruments, a session peak, inventory completion, and a throughput trace alongside readiness controls. Use **Open scan** to return to the detailed Scan Console. See [Status Dashboard](Status-Dashboard) for measurement definitions and stopped/idle behavior.

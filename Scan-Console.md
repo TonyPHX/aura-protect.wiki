@@ -40,3 +40,7 @@ Narrow windows stack the progress and telemetry panels. Worker lists scroll when
 ## 1.2.1 worker lanes
 
 In 1.2.1, lanes show **completed / assigned files**. The assigned total can grow as a worker pulls another batch, while the global ring retains its fixed full-inventory denominator. The native console styling and controls remain intact. See [1.2.1 release details](Development-1.2.1).
+
+## Status dashboard
+
+Version 1.2.2 adds a separate [Status performance cockpit](Status-Dashboard). Both pages use the same observed scan telemetry; the existing Scan Console and controls are preserved.

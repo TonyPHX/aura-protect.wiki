@@ -1,5 +1,19 @@
 # Aura Protect Release Notes
 
+## Version 1.2.2 — Status Performance Cockpit
+
+Released November 3, 2026. [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.2).
+
+- Replaced the Status list with a graphite/cyan/blue/violet dashboard and three speedometer-style instruments: current files/second, session average/peak, and inventory completion.
+- Added the recent-minute throughput trace, session timing/result readouts, file activity, and system/readiness cards while preserving their actions.
+- Speed measurements use actual file completions and monotonic elapsed intervals. Shared adaptive dial ranges are explicit. Idle/preparation/stopped states do not invent live activity.
+- Session peak survives chart eviction; average/peak reset for a new scan. No continuous animation timer was added. Needle transitions honor Reduce Motion, and compact layouts remain scrollable.
+- Preserved the Scan Console, 1.2.1 scheduler, ClamAV 1.5.4, coverage rules, updates, and quarantine/recovery behavior.
+
+Validation: 15 tests, including dashboard timing/scale/reset checks and existing real-engine, cancellation, coverage, cache, and history regressions; native wide/compact/idle previews inspected; optimized universal builds and package verification. Apple silicon was exercised; Intel was cross-compiled. No additional scan-speed or CPU-utilization claim is made.
+
+[Status Dashboard guide and native preview](Status-Dashboard).
+
 ## Version 1.2.1 — Faster Scan Scheduling
 
 Released November 3, 2026. [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.1). [Performance details](Development-1.2.1).

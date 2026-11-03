@@ -1,6 +1,6 @@
 # Release Housekeeping
 
-Updated November 3, 2026. Public release: **[1.2.1](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.1)**. Source merged, release tagged, universal ZIP/checksum published, and wiki instructions promoted.
+Updated November 3, 2026. Public release: **[1.2.2](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.2)**. Source merged, release tagged, universal ZIP/checksum published, and wiki instructions promoted. The Status performance dashboard guide includes a native preview labeled with illustrative data. Fifteen tests pass.
 
 ## Each update
 
