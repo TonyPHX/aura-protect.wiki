@@ -1,8 +1,8 @@
 # Aura Protect Release Notes
 
-## Version 1.2.1 — Unreleased development candidate
+## Version 1.2.1 — Faster Scan Scheduling
 
-Prepared November 3, 2026; **not yet a published release**. [Candidate details and release status](Development-1.2.1).
+Released November 3, 2026. [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.1). [Performance details](Development-1.2.1).
 
 - Preserves the native 1.2.0 Scan Console and existing product features. ClamAV remains 1.5.4.
 - Uses bounded shared batches for larger scans, allowing workers to take more work as soon as they finish. Small scans retain one batch per worker.
@@ -11,7 +11,7 @@ Prepared November 3, 2026; **not yet a published release**. [Candidate details a
 - Checks each batch's expected versus returned file count and reports missing results as unconfirmed coverage. Cancellation stops pending work from launching.
 - Explicitly builds both Mac architectures. Eleven tests pass, including real-engine scanning, missing-result refusal, cancellation, cache safety, and history compatibility. Intel is cross-compiled, not exercised on separate Intel hardware.
 
-Targeted comparisons measured roughly 49% faster preparation and 64% faster matching on a deliberately uneven workload with current full definitions. These fixture results do not establish a full-disk speed guarantee. [Methodology and measurements](https://github.com/TonyPHX/aura-protect/blob/codex/aura-protect-1.2.1/PERFORMANCE.md).
+Targeted comparisons measured roughly 49% faster preparation and 64% faster matching on a deliberately uneven workload with current full definitions. These fixture results do not establish a full-disk speed guarantee. [Methodology and measurements](https://github.com/TonyPHX/aura-protect/blob/v1.2.1/PERFORMANCE.md).
 
 ## Version 1.2.0 — Native Scan Console
 

@@ -109,6 +109,6 @@ Detections have a dedicated panel; genuine operational errors have a separate lo
 
 Aura Protect never deletes files automatically. See [Results and Quarantine](Results-and-Quarantine).
 
-## Upcoming 1.2.1 performance changes
+## 1.2.1 performance changes
 
-The unreleased candidate uses a bounded shared batch queue for larger scans and faster metadata preparation. Existing modes and coverage settings are preserved. History and reports add phase timings to help identify whether preparation, startup, or matching dominates a long scan. See [candidate measurements and limits](Development-1.2.1); these changes are not in the published 1.2.0 download.
+Version 1.2.1 uses a bounded shared batch queue for larger scans and faster metadata preparation. Existing modes and coverage settings are preserved. History and reports add phase timings to help identify whether preparation, startup, or matching dominates a long scan. See [measurements and limits](Development-1.2.1). These changes are included in the published 1.2.1 download.
