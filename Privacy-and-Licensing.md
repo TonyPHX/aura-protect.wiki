@@ -44,4 +44,4 @@ Aura Protect is an independent community project and is not affiliated with, spo
 
 ## Scan-completion flag
 
-After the scan-completion flag fully appears in About & Licenses, fireworks play around it for 30 seconds the first time the page is viewed in that app session. The flag stays visible until Aura Protect quits, including during later scans. With Reduce Motion enabled, the flag appears without fireworks.
+The scan-completion flag in **About & Licenses** fades into view with a blue-white shimmer. Once it fully appears, the 30-second fireworks play once per app session. The flag stays visible until the app quits. Reduce Motion suppresses the animated effects.

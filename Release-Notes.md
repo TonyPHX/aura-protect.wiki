@@ -1,5 +1,13 @@
 # Aura Protect Release Notes
 
+## Version 1.2.6
+
+[Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.6).
+
+The Performance Cockpit shows a digital **Files Scanned** counter. It updates during file discovery and keeps the final count visible after the scan.
+
+The scan-completion flag in **About & Licenses** fades into view with a blue-white shimmer. Once it fully appears, the 30-second fireworks play once per app session. The flag stays visible until the app quits. Reduce Motion suppresses the animated effects.
+
 ## Version 1.2.5
 
 [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.5).

@@ -10,7 +10,7 @@ Aura Protect 1.2.2 turns Status into a native performance cockpit while preservi
 
 - **Scan Velocity:** file completions during the latest measured interval, normally one second. The needle moves as new observations arrive. Idle, preparation, and stopped states do not display a fabricated live rate.
 - **Session Average:** completed files divided by measured scan-client processing time through the latest sample. Inventory and scanner startup are excluded. **Peak Interval** is the highest observed interval in this scan, retained even after that point leaves the chart.
-- **Inventory Progress:** completed files divided by the full eligible inventory. The total is unknown during inventory, so no percentage is invented. Skipped, reused, incomplete, and error counts remain separate.
+- **Files Scanned:** a digital count of files processed in the current or most recent scan. It updates while files are still being discovered. Skipped, reused, incomplete, and error counts appear separately.
 
 The two speed dials share an adaptive numerical range, shown as **AUTO** and a files/second ceiling. The range follows the measured session peak. Needle position is relative to that visible range, not a hardware performance rating or a comparison with another computer.
 
