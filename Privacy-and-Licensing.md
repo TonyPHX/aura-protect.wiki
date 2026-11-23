@@ -41,3 +41,7 @@ The application includes an official ClamAV runtime and can install a newer offi
 The active ClamAV runtime is distributed under the GNU General Public License version 2. ClamAV's third-party notices are preserved with the runtime and in the Aura Protect source repository.
 
 Aura Protect is an independent community project and is not affiliated with, sponsored by, or endorsed by Cisco Systems or the ClamAV project. Product names and trademarks belong to their respective owners.
+
+## Scan-completion flag
+
+After the scan-completion flag fully appears in About & Licenses, fireworks play around it for 30 seconds the first time the page is viewed in that app session. The flag stays visible until Aura Protect quits, including during later scans. With Reduce Motion enabled, the flag appears without fireworks.

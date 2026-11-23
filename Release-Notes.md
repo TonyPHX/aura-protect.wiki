@@ -1,5 +1,11 @@
 # Aura Protect Release Notes
 
+## Version 1.2.5
+
+[Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.5).
+
+After the scan-completion flag fully appears in About & Licenses, fireworks play around it for 30 seconds the first time the page is viewed in that app session. The flag stays visible until Aura Protect quits, including during later scans. With Reduce Motion enabled, the flag appears without fireworks.
+
 ## Version 1.2.4
 
 [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.4).

@@ -12,9 +12,9 @@ Aura Protect is a native macOS graphical front end for the open-source ClamAV an
 4. [Resolve common problems](Troubleshooting)
 5. [Read the detailed release notes](Release-Notes)
 
-## Current release: 1.2.4
+## Current release: 1.2.5
 
-[Download Aura Protect 1.2.4](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.4) for macOS 14 or later. The app supports Apple silicon and Intel and uses ad-hoc signing.
+[Download Aura Protect 1.2.5](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.5) for macOS 14 or later. The app supports Apple silicon and Intel and uses ad-hoc signing.
 
 - A native [Status performance cockpit](Status-Dashboard) with live and average speedometers, session peak, inventory progress, and measured throughput.
 - Scanning begins as eligible files are discovered, with live completion counts before the final total is known.
