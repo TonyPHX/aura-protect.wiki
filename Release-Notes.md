@@ -1,5 +1,17 @@
 # Aura Protect Release Notes
 
+## Version 1.2.3
+
+[Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.3).
+
+Aura Protect 1.2.3 bundles the ClamAV 1.5.5 security update.
+
+- Scan Results explain incomplete inspections and skipped files, with Finder and Full Disk Access shortcuts where applicable.
+- Engine updates check scan readiness with clean and harmless detection fixtures before activation.
+- Synthetic serial scans of 512 small files and 24 ZIPs both completed faster than with 1.5.4. Parallel throughput validation remains pending because the test session could not bind the daemon socket.
+
+The macOS ZIP contains a universal, ad-hoc-signed app for Apple silicon and Intel. A SHA-256 checksum is provided alongside the download.
+
 ## Version 1.2.2 — Status Performance Cockpit
 
 Released November 3, 2026. [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.2).

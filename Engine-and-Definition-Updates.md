@@ -19,3 +19,7 @@ Updates wait for an active scan to finish. Reuse of clean results is invalidated
 A working installed engine and installed definitions permit scanning even when online checks fail. This does not mean those components are current: review the last successful check and update when connectivity returns. Missing or unusable components still prevent successful scanning.
 
 Full Disk Access affects access to protected locations, not whether a readable file can be submitted to the engine.
+
+## Engine activation
+
+Aura Protect 1.2.3 bundles ClamAV 1.5.5. Before switching to a downloaded engine, Aura Protect checks that it can scan a clean file and recognize a harmless test fixture. It also checks the installed definitions when available. If validation fails, the current engine stays active.

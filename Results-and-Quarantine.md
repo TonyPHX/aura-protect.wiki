@@ -97,3 +97,7 @@ When **Reuse unchanged clean files** is enabled, a reused result requires matchi
 ## 1.2.1 timing and coverage details
 
 Version 1.2.1 adds preparation, scanner-startup, and scanning durations to new History entries and saved reports; older entries remain readable. A mismatch between expected and returned batch results produces an error rather than a clean completion. Quarantine and restoration behavior is unchanged. See [1.2.1 release details](Development-1.2.1).
+
+## Scan coverage
+
+Results opens automatically when a completed scan has skipped files. Incomplete inspections identify encryption or scan limits and provide a Finder shortcut. Skipped-file guidance covers access permissions, size limits, and filenames.
