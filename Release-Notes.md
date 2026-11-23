@@ -1,5 +1,15 @@
 # Aura Protect Release Notes
 
+## Version 1.2.4
+
+[Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.4).
+
+Aura Protect now scans eligible files as it discovers them. During discovery, the console shows files completed. A percentage and estimated time remaining become available once the eligible total is known.
+
+About & Licenses has a small American flag easter egg. It appears when a scan starts and is fully revealed when the scan completes.
+
+The universal macOS ZIP includes ClamAV 1.5.5. A real-engine serial test verified that a file result arrives before the input list closes. Live parallel validation remains pending because the test environment blocks ClamAV’s daemon socket.
+
 ## Version 1.2.3
 
 [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.3).

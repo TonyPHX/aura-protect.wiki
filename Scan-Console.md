@@ -8,9 +8,9 @@ Aura Protect 1.2.0 introduces a native dark science-console design on the Scan s
 
 ## Progress and phases
 
-- **Preparing inventory:** the total is not known yet, so the console shows an indeterminate indicator rather than inventing a percentage.
+- **Discovering files:** scanning can already be underway. The console shows the completed file count while the total is unknown.
 - **Preparing scanner:** definitions or workers may still be loading. Rates remain unavailable until work is measured.
-- **Scanning:** the ring shows completed files divided by the eligible scan inventory. Reused and skipped files have separate counts.
+- **Scanning after discovery:** the ring shows completed files divided by the eligible scan inventory. Reused and skipped files have separate counts.
 - **Stopped, failed, or finished:** the console preserves observed counts. A cancelled scan retains partial progress; completion does not turn incomplete or skipped files into clean files.
 
 ## Measured throughput and timing
@@ -21,7 +21,7 @@ Elapsed time includes inventory and scanner preparation. Remaining time is an es
 
 ## Worker queues
 
-Each lane represents an actual client queue. The bar and numeric count show completed versus queued files, with the latest reported path available on hover. Finished, stopped, and issue states are labeled. Small inventories may use fewer queues than the configured worker limit; cached-only or skipped-only runs may submit no files.
+Each lane represents a scanner worker. Its count tracks file results as paths are streamed to the scanner, with the latest reported path available on hover. Finished, stopped, and issue states are labeled.
 
 Files are balanced by estimated size, not assigned permanently to workers by file type. Single-process fallback is shown as one queue.
 

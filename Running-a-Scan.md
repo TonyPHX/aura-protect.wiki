@@ -10,7 +10,7 @@ Full Disk Access allows protected locations to be inspected. Readable files can 
 
 The default target is your home folder. Use **Choose Target…** to select another file or folder, or open **Quick targets** to scan Downloads, Desktop, or Applications. Finder Services and Open With can queue selected targets; see [Background Scans and Finder](Background-Scans-and-Finder).
 
-Aura Protect first inventories eligible files. This gives the progress meter a real total before scanning begins. In version 1.1.0, the same inventory is passed to ClamAV, avoiding a second directory traversal.
+Aura Protect starts ClamAV while discovering eligible files and sends each eligible file to the scanner as it is found. The console shows the completed file count during discovery and adds the percentage and estimated time remaining when the eligible total is known.
 
 ## Start, monitor, or cancel
 
@@ -32,8 +32,8 @@ Parallel scanning uses ClamAV's warm daemon and byte-balanced concurrent file-li
 
 - Keeps the daemon warm between scans so definitions do not need to be loaded repeatedly.
 - Balances workers using estimated file size, reducing the chance that one worker receives all large files.
-- Reuses the inventory created for progress.
-- Falls back to the same inventory in single-process mode if parallel startup fails.
+- Receives eligible paths as discovery runs.
+- Streams eligible paths to a single scanner process if parallel startup fails.
 
 The warm daemon stops before engine or definition updates and when Aura Protect exits.
 
