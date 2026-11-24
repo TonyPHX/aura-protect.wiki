@@ -39,4 +39,6 @@ Narrow windows stack the progress and telemetry panels. Worker lists scroll when
 
 ## Scanner readiness
 
+The **Scanner Ready** section collapses automatically when a scan starts, making more room for scan progress and worker activity. You can reopen it during a scan.
+
 Expand the readiness row on **Scan** for engine, definitions, Full Disk Access, worker checks, and installed signature counts. The throughput panel includes live, average, and peak rates.
