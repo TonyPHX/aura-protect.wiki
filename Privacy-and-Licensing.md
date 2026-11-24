@@ -12,7 +12,7 @@ The scan console derives file rates and worker progress from local scanner outpu
 
 ## Local history and optional background work
 
-The latest 100 completed scans are stored privately at `~/Library/Application Support/Aura Protect/scan-history.json`. Turn off **Save scan history** in **History** to stop saving new results. Use **Clear All History…** and confirm to remove saved entries. Entries include paths and detection details; review private paths before sharing reports. Quarantine files and recovery metadata are stored under the same support directory in `Quarantine`.
+When history is enabled, up to 100 scan results are stored privately at `~/Library/Application Support/Aura Protect/scan-history.json`. Turn off **Save scan history** in **History** to stop saving new results. Use **Clear All History…** and confirm to remove saved entries. Entries include paths and detection details; review private paths before sharing reports. Quarantine files and recovery metadata are stored under the same support directory in `Quarantine`.
 
 Daily scheduling and Downloads monitoring are optional and off by default. They run only while Aura is open, use local scanning, and never move detected files automatically. Monitoring does not prevent a file from opening.
 
@@ -26,7 +26,7 @@ Aura Protect is free and open-source software distributed under the GNU General 
 - [Aura Protect GPLv2 license](https://github.com/TonyPHX/aura-protect/blob/main/LICENSE)
 - [Third-party notices](https://github.com/TonyPHX/aura-protect/blob/main/THIRD_PARTY_NOTICES.md)
 
-The copyright year shown in **About & Licenses** follows the Mac's system year and never displays a year earlier than 2026. Beginning with Aura Protect 1.1.1, the year is rendered as an unlocalized literal so it appears as a calendar year such as 2026, without a thousands separator.
+The copyright year in **About & Licenses** follows the Mac’s system year, with 2026 as the earliest displayed year.
 
 ## ClamAV attribution
 
