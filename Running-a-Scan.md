@@ -12,13 +12,14 @@ The default target is your home folder. Use **Choose Target…** to select anoth
 
 Aura Protect starts ClamAV while discovering eligible files and sends each eligible file to the scanner as it is found. The console shows the completed file count during discovery and adds the percentage and estimated time remaining when the eligible total is known.
 
-## Start, monitor, or cancel
+## Start, pause, resume, or cancel
 
 1. Open **Scan**.
 2. Confirm the target.
 3. Select **Start Scan**.
 4. Watch the segmented file-progress ring, measured throughput, worker queues, elapsed time, and approximate remaining time in the [Scan Console](Scan-Console).
-5. Select **Cancel Scan** if you need to stop. Cancellation does not delete or quarantine anything.
+5. Select **Pause Scan** to suspend malware inspection. File discovery continues and queues the files it finds. Select **Resume Scan** to continue the same scan.
+6. Select **Cancel Scan** to stop, including while paused. Cancellation does not delete or quarantine anything.
 
 The estimate becomes more useful after enough files have completed. Large archives and disk contention can still change the remaining time.
 
@@ -53,7 +54,7 @@ Turn automatic tuning off only when testing a specific manual value. More worker
 
 ### Reuse unchanged clean files
 
-Aura Protect 1.2.8 enables reuse when you have no saved preference. Saved on or off selections carry forward.
+Reuse defaults to on when you have no saved preference. Aura Protect remembers your choice.
 
 
 When enabled:
@@ -109,7 +110,3 @@ Review skipped, incomplete, reused, and error totals before treating a scan as c
 Detections have a dedicated panel; genuine operational errors have a separate log. Clean per-file output and routine access-failure chatter are omitted from that log. Review skipped and incomplete details separately.
 
 Aura Protect never deletes files automatically. See [Results and Quarantine](Results-and-Quarantine).
-
-## 1.2.1 performance changes
-
-Version 1.2.1 uses a bounded shared batch queue for larger scans and faster metadata preparation. Existing modes and coverage settings are preserved. History and reports add phase timings to help identify whether preparation, startup, or matching dominates a long scan. See [measurements and limits](Development-1.2.1). These changes are included in the published 1.2.1 download.
