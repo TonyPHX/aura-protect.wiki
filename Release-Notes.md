@@ -1,5 +1,15 @@
 # Aura Protect Release Notes
 
+## Version 1.2.8
+
+[Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.8).
+
+- File discovery starts while ClamAV launches. Aura Protect buffers the first paths, then sends later paths in small batches.
+- Scan History and exported reports show discovery time, scanner input delivery time including waits, and time to first file result.
+- **Reuse unchanged clean files** defaults on for installations with no saved preference. Existing preferences are preserved. Reuse verifies file contents during the current app session.
+
+Eighteen tests passed. The build environment blocks the Unix socket required by one parallel ClamAV integration test. A before-and-after full-disk speedup remains unmeasured.
+
 ## Version 1.2.7
 
 [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.7).

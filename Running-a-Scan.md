@@ -53,7 +53,8 @@ Turn automatic tuning off only when testing a specific manual value. More worker
 
 ### Reuse unchanged clean files
 
-This optional incremental mode is off by default.
+Aura Protect 1.2.8 enables reuse when you have no saved preference. Saved on or off selections carry forward.
+
 
 When enabled:
 
@@ -97,7 +98,7 @@ A completed scan covers every eligible file in the selected inventory. Files may
 - Inside directories macOS would not allow Aura Protect to enumerate
 - Named with line breaks, which the command-line result protocol cannot safely represent
 - Intentionally excluded through hidden-file or symbolic-link settings
-- Reused through optional incremental mode
+- Reused through clean-file reuse
 
 Encrypted files or files that hit inspection limits appear under **Files needing further inspection**. They are not confirmed clean or confirmed malware.
 

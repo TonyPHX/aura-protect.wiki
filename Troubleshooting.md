@@ -61,7 +61,7 @@ Aura Protect will:
 
 1. Stop the failed daemon.
 2. Mark parallel acceleration unavailable.
-3. Continue using the prepared inventory in single-process mode.
+3. Continue using the same discovery pass in single-process mode.
 4. Show the fallback status on the dashboard.
 
 If this repeats:
@@ -83,7 +83,7 @@ Inventory is indeterminate until a total exists. Throughput samples begin once s
 
 Large archives can take much longer than ordinary files. Version 1.1.0 balances workers by estimated file size, but compressed contents can expand unpredictably.
 
-The displayed total is established before scanning. Oversized, unreadable, reused, or intentionally excluded files are reported separately rather than silently counted as scanned.
+The total becomes known when file discovery completes. Scanning can already be underway. Oversized, unreadable, reused, or intentionally excluded files are reported separately rather than silently counted as scanned.
 
 ## Files were skipped
 
@@ -103,7 +103,7 @@ Increase the file-size limit or correct access only when appropriate. Larger lim
 
 ## Incremental mode reused unexpected files
 
-Incremental reuse checks file contents, identity, and stable metadata, and is invalidated by changes to scan options, the engine executable/version, and every database file. It lasts only for the current app session. Content hashing itself takes time; disable reuse if it does not help your workload.
+Incremental reuse checks file contents, identity, and stable metadata, and is invalidated by changes to scan options, the engine executable/version, and every database file. It lasts only for the current app session. Reuse defaults on when no preference is saved. Content hashing itself takes time; disable reuse if it does not help your workload.
 
 Turn **Reuse unchanged clean files** off and run another scan to force every eligible file through ClamAV again.
 

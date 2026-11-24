@@ -17,7 +17,7 @@ Aura Protect 1.2.0 introduces a native dark science-console design on the Scan s
 
 **Files / sec** measures observed file completions. The chart retains the recent minute with at most 61 samples, normally one per second plus a final partial interval. It does not display fabricated waveforms, CPU load, or a security score. Initial data can be a single point; an interval with no file completions can be zero.
 
-Elapsed time includes inventory and scanner preparation. Remaining time is an estimate and can change sharply with large or compressed files. The chart's time axis starts when the scan clients begin.
+Discovery begins as ClamAV launches and continues while it scans. Aura Protect holds a bounded set of initial paths and delivers subsequent paths in small batches. History and exported reports show directory discovery time separately from input delivery, which includes waiting for the scanner. Time to first file result measures from scan start. These timings can overlap. Remaining time is an estimate and can change sharply with large or compressed files. The chart's time axis starts when the scan clients begin.
 
 ## Worker queues
 

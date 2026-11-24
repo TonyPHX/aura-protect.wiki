@@ -11,7 +11,7 @@ Review these values:
 - **Scan errors** — scanner or per-file errors
 - **Skipped by limits or access** — files not submitted because of size, access, or unsupported line-break filenames
 - **Incomplete inspection** — encrypted files or files that reached inspection limits; neither confirmed clean nor confirmed malware
-- **Unchanged files reused** — clean results reused by optional incremental mode
+- **Unchanged files reused** — previous clean results reused after content verification
 - **Duration** and **average throughput**
 - **Protection signatures** active for the scan
 
@@ -39,6 +39,7 @@ Select **Save Report…** after the scan. The text report includes:
 - Active ClamAV engine
 - Protection-signature count
 - Scanned, detected, error, skipped, incomplete, and reused totals
+- Discovery time, scanner input delivery time including waits, and time to first file result
 - Duration and throughput
 - Detection paths and signature names
 - Incomplete-inspection paths
