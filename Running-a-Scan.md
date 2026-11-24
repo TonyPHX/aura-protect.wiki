@@ -60,6 +60,8 @@ File verification runs off the UI thread so file reads and hashing do not direct
 
 Reuse defaults to on when you have no saved preference. Aura Protect remembers your choice.
 
+Aura Protect keeps up to 100,000 clean results for reuse during the current session. Reaching the limit can reduce reuse on later scans. Eligible files without a verified cached result are still scanned.
+
 
 When enabled:
 
