@@ -1,5 +1,13 @@
 # Aura Protect Release Notes
 
+## Version 1.2.9
+
+[Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.9).
+
+- **History** lets you turn off saving new scan results or clear all saved entries after confirmation. Saving is on by default.
+- Scans that fail after starting are labeled in History. History also shows local storage errors.
+- The American flag is always visible in **About & Licenses**. Fireworks play once per app session when you view the page after the first completed scan. Reduce Motion suppresses the fireworks.
+
 ## Version 1.2.8
 
 [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.8).
