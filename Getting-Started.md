@@ -2,7 +2,7 @@
 
 ## Download the Mac app
 
-Open the [latest GitHub release](https://github.com/TonyPHX/aura-protect/releases/latest), download the macOS ZIP, extract **Aura Protect.app**, and move it to Applications. Quit an older running copy before replacing it. Version 1.2.8 supports Apple silicon and Intel Macs running macOS 14 or later.
+Open the [latest GitHub release](https://github.com/TonyPHX/aura-protect/releases/latest), download the macOS ZIP, extract **Aura Protect.app**, and move it to Applications. Quit an older running copy before replacing it. Version 1.2.9 supports Apple silicon and Intel Macs running macOS 14 or later.
 
 ## Build from source
 
@@ -51,4 +51,4 @@ For next steps, see [Running a Scan](Running-a-Scan), [Background Scans and Find
 
 ## Current release and source
 
-The current public release is [1.2.8](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.8). The [Scan page](Scan-Console) shows current scan speed and system readiness. For performance changes, validation, and limitations, see [1.2.1 details](Development-1.2.1).
+The current public release is [1.2.9](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.9). The [Scan page](Scan-Console) shows current scan speed and system readiness. For performance changes, validation, and limitations, see [1.2.1 details](Development-1.2.1).
