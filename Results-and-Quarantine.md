@@ -77,7 +77,7 @@ If the original location is occupied, move or rename the existing file yourself 
 
 If you choose to keep remaining detected files in place, use **Keep Remaining Files and Mark Reviewed…** and confirm. Background scans wait until findings are quarantined or explicitly reviewed.
 
-**History** retains the most recent 100 completed scans locally, including target, result counts, detections, mode, workers, and duration. It does not turn a reused or incomplete inspection into a new clean scan.
+**History** can retain up to 100 scan results on this Mac, including outcome, target, result counts, detections, mode, workers, and duration. Turn off **Save scan history** to stop recording new results. Select **Clear All History…** and confirm to delete saved entries. It does not turn a reused or incomplete inspection into a new clean scan.
 
 ## False positives
 
