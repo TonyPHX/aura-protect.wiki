@@ -1,5 +1,13 @@
 # Aura Protect Release Notes
 
+## Version 1.2.7
+
+[Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.7).
+
+- The Scan page combines target selection, scan progress, worker queues, and live, average, and peak throughput. Expand the readiness row for engine, definitions, file access, and worker checks.
+- Choose **Scan → Quick targets → Scan Entire Disk** to scan from the filesystem root using your current settings and macOS permissions.
+- **About & Licenses** shows the installed Aura Protect version beneath the app name.
+
 ## Version 1.2.6
 
 [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.6).

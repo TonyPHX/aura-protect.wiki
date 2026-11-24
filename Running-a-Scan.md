@@ -2,13 +2,13 @@
 
 ## Before scanning
 
-A working installed ClamAV engine and installed definition databases are required. An unsuccessful online update check does not prevent scanning with those installed components. The Status screen distinguishes available scanning from current update checks.
+A working installed ClamAV engine and installed definition databases are required. An unsuccessful online update check does not prevent scanning with those installed components. The readiness row on **Scan** distinguishes available scanning from current update checks.
 
 Full Disk Access allows protected locations to be inspected. Readable files can be scanned without it; inaccessible locations may be skipped. Parallel availability affects speed, with single-process fallback when parallel startup fails.
 
 ## Choose a target
 
-The default target is your home folder. Use **Choose Target…** to select another file or folder, or open **Quick targets** to scan Downloads, Desktop, or Applications. Finder Services and Open With can queue selected targets; see [Background Scans and Finder](Background-Scans-and-Finder).
+The default target is your home folder. Use **Choose Target…** to select another file or folder, or open **Quick targets** to scan Downloads, Desktop, Applications, or Entire Disk. **Scan Entire Disk** starts at the filesystem root and follows your scan settings and macOS permissions. Finder Services and Open With can queue selected targets; see [Background Scans and Finder](Background-Scans-and-Finder).
 
 Aura Protect starts ClamAV while discovering eligible files and sends each eligible file to the scanner as it is found. The console shows the completed file count during discovery and adds the percentage and estimated time remaining when the eligible total is known.
 
@@ -112,7 +112,3 @@ Aura Protect never deletes files automatically. See [Results and Quarantine](Res
 ## 1.2.1 performance changes
 
 Version 1.2.1 uses a bounded shared batch queue for larger scans and faster metadata preparation. Existing modes and coverage settings are preserved. History and reports add phase timings to help identify whether preparation, startup, or matching dominates a long scan. See [measurements and limits](Development-1.2.1). These changes are included in the published 1.2.1 download.
-
-## Status dashboard in 1.2.2
-
-Status now provides live/average speed instruments, a session peak, inventory completion, and a throughput trace alongside readiness controls. Use **Open scan** to return to the detailed Scan Console. See [Status Dashboard](Status-Dashboard) for measurement definitions and stopped/idle behavior.

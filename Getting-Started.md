@@ -2,7 +2,7 @@
 
 ## Download the Mac app
 
-Open the [latest GitHub release](https://github.com/TonyPHX/aura-protect/releases/latest), download the macOS ZIP, extract **Aura Protect.app**, and move it to Applications. Quit an older running copy before replacing it. Version 1.2.6 supports Apple silicon and Intel Macs running macOS 14 or later.
+Open the [latest GitHub release](https://github.com/TonyPHX/aura-protect/releases/latest), download the macOS ZIP, extract **Aura Protect.app**, and move it to Applications. Quit an older running copy before replacing it. Version 1.2.7 supports Apple silicon and Intel Macs running macOS 14 or later.
 
 ## Build from source
 
@@ -27,16 +27,16 @@ Because community builds are ad-hoc signed rather than notarized with an Apple D
 
 Aura Protect checks Full Disk Access when it launches.
 
-1. Select **Enable** when the Full Disk Access status is red.
+1. On **Scan**, expand the readiness row and select **Enable access…**.
 2. In **System Settings → Privacy & Security → Full Disk Access**, add or enable Aura Protect.
 3. Quit and reopen Aura Protect if macOS requests it.
-4. Return to **Status** and select **Check Again**.
+4. Return to the Full Disk Access dialog and select **Check Again**.
 
 Full Disk Access lets Aura Protect read protected locations such as Mail, Messages, browser data, and other privacy-controlled folders. It does not give Aura Protect permission to delete detections automatically.
 
 ## Let startup checks finish
 
-The Status dashboard checks:
+Expand the readiness row on **Scan** to check:
 
 - Full Disk Access
 - ClamAV engine version
@@ -51,4 +51,4 @@ For next steps, see [Running a Scan](Running-a-Scan), [Background Scans and Find
 
 ## Current release and source
 
-The current public release is [1.2.6](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.6). The [Status Dashboard](Status-Dashboard) shows current scan speed and system readiness. For performance changes, validation, and limitations, see [1.2.1 details](Development-1.2.1).
+The current public release is [1.2.7](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.7). The [Scan page](Scan-Console) shows current scan speed and system readiness. For performance changes, validation, and limitations, see [1.2.1 details](Development-1.2.1).

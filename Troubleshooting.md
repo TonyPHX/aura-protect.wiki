@@ -2,7 +2,7 @@
 
 ## A readiness item is red
 
-Open **Status** and review the affected item. Aura needs a working installed engine and installed databases. Update checks can fail while offline without disabling those components. Check the last successful definition check in **Updates** and update when possible.
+Open **Scan**, expand the readiness row, and review the affected item. Aura needs a working installed engine and installed databases. Update checks can fail while offline without disabling those components. Check the last successful definition check in **Updates** and update when possible.
 
 Full Disk Access is needed for protected locations; readable files can still be scanned without it.
 
@@ -13,7 +13,7 @@ Parallel scanner availability affects performance, not malware-detection logic. 
 1. Open **System Settings → Privacy & Security → Full Disk Access**.
 2. Add or enable Aura Protect.
 3. Quit and reopen Aura Protect if macOS requests it.
-4. Return to Status and select **Check Again**.
+4. Return to the Full Disk Access dialog and select **Check Again**.
 
 Aura Protect cannot enable this permission on your behalf.
 
@@ -69,7 +69,7 @@ If this repeats:
 - Quit and reopen Aura Protect.
 - Confirm the ClamAV engine is current.
 - Confirm definitions are current.
-- Return to Status and recheck parallel availability.
+- Expand the readiness row on **Scan** and choose **Check workers**.
 
 A warm daemon is reused only while it remains healthy and its settings still match the next scan.
 
@@ -156,4 +156,4 @@ Version 1.2.1 records preparation, startup, and scanning time separately in Hist
 
 ## Why does the speedometer drop or show Standby?
 
-A file/second reading measures completed files, not CPU work. A long archive can leave a measured interval at zero while scanning continues. Preparation has no invented rate, and stopped scans park the live needle. Average, peak, and the trace may show the last session, labeled **Last Scan**. The visible adaptive range changes with the session peak, so compare numerical rates rather than needle position alone. See [Status Dashboard](Status-Dashboard).
+A file/second reading measures completed files, not CPU work. A long archive can leave a measured interval at zero while scanning continues. Rates appear after the scanner has measured throughput. After a scan, the panel retains the last measured rate, average, peak, and recent trace. See [Scan Console](Scan-Console).

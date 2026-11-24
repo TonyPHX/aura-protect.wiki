@@ -41,6 +41,6 @@ Narrow windows stack the progress and telemetry panels. Worker lists scroll when
 
 In 1.2.1, lanes show **completed / assigned files**. The assigned total can grow as a worker pulls another batch, while the global ring retains its fixed full-inventory denominator. The native console styling and controls remain intact. See [1.2.1 release details](Development-1.2.1).
 
-## Status dashboard
+## Scanner readiness
 
-Version 1.2.2 adds a separate [Status performance cockpit](Status-Dashboard). Both pages use the same observed scan telemetry; the existing Scan Console and controls are preserved.
+Expand the readiness row on **Scan** for engine, definitions, Full Disk Access, worker checks, and installed signature counts. The throughput panel includes live, average, and peak rates.
