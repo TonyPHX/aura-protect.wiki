@@ -1,6 +1,6 @@
 # Status Performance Dashboard
 
-**Historical guide for 1.2.2–1.2.6.** In 1.2.7, open the [Scan page](Scan-Console) for throughput and scanner readiness.
+**Archived guide for releases 1.2.2 through 1.2.6.** For the current app, see the [Scan page guide](Scan-Console).
 
 Aura Protect 1.2.2 turns Status into a native performance cockpit while preserving the separate [Scan Console](Scan-Console) and the 1.2.1 scan scheduler.
 
