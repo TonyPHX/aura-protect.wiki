@@ -12,13 +12,13 @@ Aura Protect is a native macOS graphical front end for the open-source ClamAV an
 4. [Resolve common problems](Troubleshooting)
 5. [Read the detailed release notes](Release-Notes)
 
-## Current release: 1.2.9
+## Download
 
-[Download Aura Protect 1.2.9](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.9) for macOS 14 or later. The app supports Apple silicon and Intel and uses ad-hoc signing.
+[Download the latest Aura Protect release](https://github.com/TonyPHX/aura-protect/releases/latest) for macOS 14 or later. The app supports Apple silicon and Intel and uses ad-hoc signing.
 
 - A single [Scan page](Scan-Console) with target presets, progress, throughput, worker queues, and scanner readiness.
 - Scanning begins as eligible files are discovered, with live completion counts before the final total is known.
-- History and saved reports separate preparation, scanner startup, and scanning time. [1.2.1 performance details and limits](Development-1.2.1).
+- History and saved reports separate preparation, scanner startup, and scanning time.
 - A native dark [Scan Console](Scan-Console) with segmented progress, measured throughput, actual worker queues, and persistent scan controls.
 - Bundled ClamAV 1.5.5 and scanning with installed definitions when offline.
 - Content-verified clean-result reuse enabled by default, invalidated by scan settings, engine changes, and all definition files.
@@ -29,6 +29,8 @@ Aura Protect is a native macOS graphical front end for the open-source ClamAV an
 - Publisher-verified engine updates with previous-engine rollback.
 
 See [Release Notes](Release-Notes), [Background Scans and Finder](Background-Scans-and-Finder), and [Engine and Definition Updates](Engine-and-Definition-Updates).
+
+- **Pause Scan** suspends inspection while discovery continues. Use **Resume Scan** to continue.
 
 ## Important safety behavior
 
