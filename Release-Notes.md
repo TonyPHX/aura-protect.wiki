@@ -1,5 +1,11 @@
 # Aura Protect Release Notes
 
+## Version 1.2.14
+
+[Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.14).
+
+Clean-file verification now reads and hashes files in bounded batches off the UI thread. This removes a source of interface stalls during large scans. Aura Protect still requires matching content and metadata before reusing a clean result.
+
 ## Version 1.2.13
 
 [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.13).
