@@ -2,7 +2,7 @@
 
 Released November 3, 2026. **Release reviewed here: [Aura Protect 1.2.1](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.1).** [Download the universal Mac app](https://github.com/TonyPHX/aura-protect/releases/download/v1.2.1/Aura-Protect-1.2.1-macOS.zip).
 
-For the newest download, see [Home](Home). Version 1.2.2 adds the [Status Dashboard](Status-Dashboard) while preserving these 1.2.1 scheduling improvements.
+**Archived performance notes.** See [Home](Home) for the current download and [Running a Scan](Running-a-Scan) for current instructions.
 
 ## Baseline and preserved features
 
