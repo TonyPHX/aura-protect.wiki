@@ -1,5 +1,11 @@
 # Aura Protect Release Notes
 
+## Version 1.2.12
+
+[Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.12).
+
+The **Scanner Ready** section collapses automatically when a scan starts, making more room for scan progress and worker activity. You can reopen it during a scan.
+
 ## Version 1.2.11
 
 [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.11).
