@@ -135,6 +135,12 @@ Finder Services may require enabling **Scan with Aura Protect** in macOS Keyboar
 
 This is an incomplete inspection, not a malware verdict. Review the affected path, obtain a readable/decrypted copy only when appropriate, or adjust the configured size limit and scan again. Do not treat the file as confirmed clean.
 
+## Crashes and freezes
+
+Aura Protect records unexpected exits and main-thread stalls locally. After relaunching, open **Help → Open Diagnostics Folder** and look for `last-issue.json`. If a matching macOS crash report is available, the file also includes its termination reason.
+
+The report includes the last responsive time, scan phase, file count, and any observed stall duration. If macOS did not supply a matching report, Aura Protect records the exit as unexpected with the cause unavailable. Diagnostics stay on this Mac.
+
 ## Reporting a problem
 
 When opening an issue, include:
