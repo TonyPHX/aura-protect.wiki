@@ -8,6 +8,8 @@ Full Disk Access allows protected locations to be inspected. Readable files can 
 
 ## Choose a target
 
+Your macOS home folder is selected when Aura Protect opens. To scan it again after choosing a different target, select **Scan → Quick targets → Scan Home Folder (username)**.
+
 The default target is your home folder. Use **Choose Target…** to select another file or folder, or open **Quick targets** to scan Downloads, Desktop, Applications, or Entire Disk. **Scan Entire Disk** starts at the filesystem root and follows your scan settings and macOS permissions. Finder Services and Open With can queue selected targets; see [Background Scans and Finder](Background-Scans-and-Finder).
 
 Aura Protect starts ClamAV while discovering eligible files and sends each eligible file to the scanner as it is found. The console shows the completed file count during discovery and adds the percentage and estimated time remaining when the eligible total is known.
@@ -18,7 +20,7 @@ Aura Protect starts ClamAV while discovering eligible files and sends each eligi
 2. Confirm the target.
 3. Select **Start Scan**.
 4. Watch the segmented file-progress ring, measured throughput, worker queues, elapsed time, and approximate remaining time in the [Scan Console](Scan-Console).
-5. Select **Pause Scan** to suspend malware inspection. File discovery continues and queues the files it finds. Select **Resume Scan** to continue the same scan.
+5. Select **Pause Scan** to suspend malware inspection. File discovery continues and queues the files it finds. Select **Resume Scan** to continue the same scan. Parallel workers can receive queued files even if another worker is still busy.
 6. Select **Cancel Scan** to stop, including while paused. Cancellation does not delete or quarantine anything.
 
 The estimate becomes more useful after enough files have completed. Large archives and disk contention can still change the remaining time.
