@@ -1,8 +1,6 @@
 # Scan Console
 
-Aura Protect 1.2.0 introduces a native dark science-console design on the Scan screen. The graphics are drawn in SwiftUI, with cyan activity, amber cautions, muted violet accents, and red for observed detections. Other pages retain their native appearance.
-
-![Aura Protect scan console](images/scan-console-1.2.0.png)
+Use the **Scan** page to choose a target, check scanner readiness, and monitor progress and file activity.
 
 *Native interface preview with illustrative figures. Real measurements depend on the selected files and scan settings.*
 
@@ -33,13 +31,11 @@ Detections, skipped files, incomplete inspections, operational errors, and reuse
 
 ## Controls and accessibility
 
+**Pause Scan**, **Resume Scan**, and **Cancel Scan** are available in the bottom action bar during a scan. File discovery continues while inspection is paused. The live rate and estimated time remaining are hidden until scanning resumes.
+
 Start/Cancel stays at the bottom while content scrolls. **Choose Target…**, **Quick targets**, and **Scan Settings** remain available when idle. **View Results** opens the report after a scan. Existing detection/incomplete-result navigation is preserved.
 
 Narrow windows stack the progress and telemetry panels. Worker lists scroll when necessary. Ring and queue transitions respect macOS Reduce Motion; numeric counters update directly. Key progress and worker counts have accessibility labels, and controls remain native keyboard-accessible buttons.
-
-## 1.2.1 worker lanes
-
-In 1.2.1, lanes show **completed / assigned files**. The assigned total can grow as a worker pulls another batch, while the global ring retains its fixed full-inventory denominator. The native console styling and controls remain intact. See [1.2.1 release details](Development-1.2.1).
 
 ## Scanner readiness
 
