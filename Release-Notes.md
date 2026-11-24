@@ -1,5 +1,11 @@
 # Aura Protect Release Notes
 
+## Version 1.2.10
+
+[Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.10).
+
+**Pause Scan** suspends malware inspection while file discovery continues. **Resume Scan** continues the same scan and processes the queued files. **Cancel Scan** is available while paused. See [Running a Scan](Running-a-Scan).
+
 ## Version 1.2.9
 
 [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.9).
