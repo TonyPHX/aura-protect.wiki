@@ -1,6 +1,6 @@
 # Engine and Definition Updates
 
-Aura Protect 1.2.0 bundles the universal ClamAV 1.5.4 runtime. **About & Licenses** shows the active runtime, which can be newer than the bundled copy.
+**About & Licenses** shows the active ClamAV runtime. The engine can be updated independently of Aura Protect.
 
 ## Engine updates
 
@@ -22,4 +22,4 @@ Full Disk Access affects access to protected locations, not whether a readable f
 
 ## Engine activation
 
-Aura Protect 1.2.3 bundles ClamAV 1.5.5. Before switching to a downloaded engine, Aura Protect checks that it can scan a clean file and recognize a harmless test fixture. It also checks the installed definitions when available. If validation fails, the current engine stays active.
+Before switching to a downloaded engine, Aura Protect checks that it can scan a clean file and recognize a harmless test fixture. It also checks the installed definitions when available. If validation fails, the current engine stays active.
