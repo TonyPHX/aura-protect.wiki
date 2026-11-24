@@ -9,9 +9,11 @@
 - [Results and Quarantine](Results-and-Quarantine)
 - [Troubleshooting](Troubleshooting)
 - [Release Notes](Release-Notes)
-- [1.2.1 Performance](Development-1.2.1)
-- [Release Housekeeping](Release-Housekeeping)
 - [Privacy and Licensing](Privacy-and-Licensing)
+
+### Maintainers
+
+- [Release Housekeeping](Release-Housekeeping)
 
 ---
 
