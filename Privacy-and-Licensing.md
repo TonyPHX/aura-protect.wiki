@@ -12,7 +12,7 @@ The scan console derives file rates and worker progress from local scanner outpu
 
 ## Local history and optional background work
 
-The latest 100 completed scans are stored privately at `~/Library/Application Support/Aura Protect/scan-history.json`. Entries include paths and detection details; review private paths before sharing reports. Quarantine files and recovery metadata are stored under the same support directory in `Quarantine`.
+The latest 100 completed scans are stored privately at `~/Library/Application Support/Aura Protect/scan-history.json`. Turn off **Save scan history** in **History** to stop saving new results. Use **Clear All History…** and confirm to remove saved entries. Entries include paths and detection details; review private paths before sharing reports. Quarantine files and recovery metadata are stored under the same support directory in `Quarantine`.
 
 Daily scheduling and Downloads monitoring are optional and off by default. They run only while Aura is open, use local scanning, and never move detected files automatically. Monitoring does not prevent a file from opening.
 
@@ -44,6 +44,6 @@ Aura Protect is an independent community project and is not affiliated with, spo
 
 ## Scan-completion flag
 
-The scan-completion flag in **About & Licenses** fades into view with a blue-white shimmer. Once it fully appears, the 30-second fireworks play once per app session. The flag stays visible until the app quits. Reduce Motion suppresses the animated effects.
+The American flag is always visible in **About & Licenses**. After the first completed scan, fireworks play for 30 seconds when the page is viewed, once per app session. Reduce Motion suppresses the fireworks.
 
 The installed Aura Protect version appears beneath the app name in **About & Licenses**.
