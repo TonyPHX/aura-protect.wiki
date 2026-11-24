@@ -56,6 +56,8 @@ Turn automatic tuning off only when testing a specific manual value. More worker
 
 ### Reuse unchanged clean files
 
+File verification runs off the UI thread so file reads and hashing do not directly block the Scan screen.
+
 Reuse defaults to on when you have no saved preference. Aura Protect remembers your choice.
 
 
