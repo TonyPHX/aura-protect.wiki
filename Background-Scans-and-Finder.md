@@ -1,6 +1,6 @@
 # Background Scans and Finder
 
-These features are available in Aura Protect 1.1.9. Downloads monitoring and scheduling are opt-in under **Scan Settings → While Aura is open**.
+Downloads monitoring and scheduling are opt-in under **Scan Settings → While Aura is open**.
 
 ## Daily scheduled scans
 
