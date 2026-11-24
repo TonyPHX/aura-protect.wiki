@@ -1,5 +1,13 @@
 # Aura Protect Release Notes
 
+## Version 1.2.13
+
+[Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.13).
+
+Aura Protect records unexpected exits and main-thread stalls locally. After relaunching, open **Help → Open Diagnostics Folder** and look for `last-issue.json`. If a matching macOS crash report is available, the file also includes its termination reason.
+
+[Diagnostics instructions](Troubleshooting#crashes-and-freezes).
+
 ## Version 1.2.12
 
 [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.12).
