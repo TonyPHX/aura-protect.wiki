@@ -1,5 +1,13 @@
 # Aura Protect Release Notes
 
+## Version 1.2.15
+
+[Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.15).
+
+Aura Protect releases temporary buffers sooner during file discovery, hashing, and scan output handling. It caps the clean-result cache at 100,000 entries and releases scan-only verification state when a scan ends. Eligible files beyond the cache limit still get scanned.
+
+A focused workload completed 450,000 verification checks at 7.5 MiB peak process memory. The original full-scan failure remains unverified with this version.
+
 ## Version 1.2.14
 
 [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.14).
