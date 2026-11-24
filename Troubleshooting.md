@@ -81,7 +81,7 @@ Inventory is indeterminate until a total exists. Throughput samples begin once s
 
 ## Progress appears slow near completion
 
-Large archives can take much longer than ordinary files. Version 1.1.0 balances workers by estimated file size, but compressed contents can expand unpredictably.
+Large archives can take much longer than ordinary files. Compressed contents can expand unpredictably.
 
 The total becomes known when file discovery completes. Scanning can already be underway. Oversized, unreadable, reused, or intentionally excluded files are reported separately rather than silently counted as scanned.
 
@@ -150,10 +150,10 @@ When opening an issue, include:
 
 Do not post private file contents, usernames, or sensitive full paths unless necessary and intentionally redacted.
 
-## Comparing slow scans with 1.2.1
+## Comparing scan performance
 
-Version 1.2.1 records preparation, startup, and scanning time separately in History and reports. Include those values, mode/worker count, engine/database versions, and skipped/incomplete totals when reporting performance. Expensive single archives can still take a long time; increased workers do not split one file across parsers. The reported fixture improvements are not a full-disk guarantee. See [measurements and release status](Development-1.2.1).
+Aura Protect records preparation, startup, and scanning time separately in History and reports. Include those values, mode/worker count, engine/database versions, and skipped/incomplete totals when reporting performance. Expensive single archives can still take a long time; increased workers do not split one file across parsers. The reported fixture improvements are not a full-disk guarantee. See [measurements and release status](Development-1.2.1).
 
-## Why does the speedometer drop or show Standby?
+## Why does the Scan page show Standby?
 
 A file/second reading measures completed files, not CPU work. A long archive can leave a measured interval at zero while scanning continues. Rates appear after the scanner has measured throughput. After a scan, the panel retains the last measured rate, average, peak, and recent trace. See [Scan Console](Scan-Console).
