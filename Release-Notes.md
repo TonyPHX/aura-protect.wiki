@@ -1,5 +1,12 @@
 # Aura Protect Release Notes
 
+## Version 1.2.11
+
+[Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.11).
+
+- Fixed a resume issue where one full worker pipe could leave other parallel scan workers idle.
+- Added **Scan Home Folder (username)** as the first Quick Targets option. Your macOS home folder is selected when the app opens.
+
 ## Version 1.2.10
 
 [Release and universal Mac download](https://github.com/TonyPHX/aura-protect/releases/tag/v1.2.10).
